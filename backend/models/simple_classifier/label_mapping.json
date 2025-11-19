@@ -1,0 +1,9 @@
+{
+  "Biology": 0,
+  "Computer Science": 1,
+  "Economics": 2,
+  "Engineering": 3,
+  "Mathematics": 4,
+  "Physics": 5,
+  "Statistics": 6
+}
